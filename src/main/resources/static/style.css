@@ -1,0 +1,73 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 12 de dez. de 2024, 06:16:38
+    Author     : ThinkPad
+*/
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+    background-color: #f8f9fa;
+    color: #000000;
+}
+
+.card-body .btn {
+  margin-right: 8px;
+}
+
+
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+body.dark-mode .card {
+    background-color: #484848;
+    color: #ffffff;
+}
+
+.btn-toggle-theme {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 999;
+}
+
+
+body.dark-mode .btn-primary {
+    background-color: #A020F0 !important; 
+    border-color: #A020F0 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode .btn-success {
+    background-color: #28C76F;
+    border-color: #28C76F;
+    color: #ffffff;
+}
+
+body.dark-mode .btn-danger {
+    background-color: #FF5B5B;
+    border-color: #FF5B5B;
+    color: #ffffff;
+}
+
+body.dark-mode .btn-secondary {
+    background-color: #999999;
+    border-color: #999999;
+    color: #ffffff;
+}
+
+body.dark-mode .btn-warning {
+    background-color: #FFD54F;
+    border-color: #FFD54F;
+    color: #ffffff;
+}
